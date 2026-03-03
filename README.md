@@ -12,22 +12,6 @@
 
 ---
 
-## 📁 Estrutura do Repositório
-
-```
-├── data/
-│   └── top_insta_influencers_data.csv   # Dataset original (200 influenciadores)
-├── queries/
-│   ├── 01_setup.cypher                  # Constraints e limpeza
-│   ├── 02_lookup_nodes.cypher           # Nós de comunidade
-│   ├── 03_import.cypher                 # Import e normalização
-│   ├── 04_relationships.cypher          # Relacionamentos derivados
-│   └── 05_analysis.cypher              # Queries de análise e cluster
-└── README.md
-```
-
----
-
 ## 🗂️ Sobre o Dataset
 
 | Campo | Tipo | Descrição |
